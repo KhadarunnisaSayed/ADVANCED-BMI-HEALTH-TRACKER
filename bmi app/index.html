@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Advanced BMI & Health Tracker</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1 data-lang="title">BMI & Health Tracker</h1>
+
+    <div class="language-section">
+      <p class="lang-label" data-lang="choose-language">🌐 Choose your language:</p>
+      <div class="language-switch">
+        <button onclick="setLanguage('en')">English</button>
+        <button onclick="setLanguage('hi')">हिन्दी</button>
+      </div>
+    </div>
+
+    <label for="theme-toggle" class="toggle-label">
+      <input type="checkbox" id="theme-toggle" onchange="toggleTheme()" />
+      <span data-lang="toggle-theme">Dark Mode</span>
+    </label>
+
+    <div class="bmi-form">
+      <input type="number" id="height" placeholder="Height in cm" />
+      <input type="number" id="weight" placeholder="Weight in kg" />
+      <select id="gender">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+      <button onclick="calculateBMI()" data-lang="calculate">Calculate BMI</button>
+    </div>
+
+    <div id="result"></div>
+    <div id="health-tip"></div>
+    <div id="ai-suggestion"></div>
+
+    <h2 data-lang="history">BMI History</h2>
+    <ul id="history"></ul>
+
+    <canvas id="bmiChart" width="400" height="200"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

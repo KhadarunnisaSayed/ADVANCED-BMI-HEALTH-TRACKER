@@ -1,0 +1,116 @@
+:root {
+  --primary-color: #004e89;
+  --secondary-color: #e0e0e0;
+  --light-bg: #f5f7fa;
+  --dark-bg: #1e1e1e;
+  --text-dark: #333;
+  --text-light: #fff;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.light {
+  background: var(--light-bg);
+  color: var(--text-dark);
+}
+
+body.dark {
+  background: var(--dark-bg);
+  color: var(--text-light);
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background: inherit;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  border: 1px solid var(--secondary-color);
+}
+
+h1, h2 {
+  text-align: center;
+  color: var(--primary-color);
+}
+
+.bmi-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.bmi-form input, .bmi-form select, .bmi-form button {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid var(--secondary-color);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.bmi-form button {
+  background-color: var(--primary-color);
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.bmi-form button:hover {
+  background-color: #003f6b;
+}
+
+.language-section {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.language-switch button {
+  margin: 0 5px;
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid var(--primary-color);
+  background: var(--primary-color);
+  color: white;
+  cursor: pointer;
+}
+
+.lang-label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+#result, #health-tip, #ai-suggestion {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+#history {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+#history li {
+  background: rgba(0, 78, 137, 0.05);
+  padding: 6px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
